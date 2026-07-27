@@ -3,7 +3,7 @@ class Fractions:
         self.numerator=numerator
         self.denominator=denominator
     
-    #__str__ ->Triggers automatically when a object is printed
+    #__str__ ->Triggers automatically when a string represenation of object is needed
     def __str__(self):
         return f"{self.numerator}/{self.denominator}"
     
